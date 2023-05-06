@@ -2,12 +2,19 @@
 To get started with data science, it's essential to choose the right course. To help with this, I have filtered courses based on the following criteria:
 
 1-The course covers the entire data science process.
+
 2-The course uses popular open-source programming tools and libraries.
+
 3-The instructors cover the basic, most popular machine learning algorithms.
+
 4-The course has a good combination of theory and application.
+
 5-The course is either on-demand or available every month or so.
+
 6-There are hands-on assignments and projects.
+
 7-The instructors are engaging and personable.
+
 8-The course has excellent ratings – generally, greater than or equal to 4.5/5.
 
 Based on the criteria mentioned above, here are the top eight [data science](https://dataisgood.com/data-science/)courses and certifications for 2023:
