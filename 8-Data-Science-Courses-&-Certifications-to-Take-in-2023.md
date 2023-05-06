@@ -28,7 +28,7 @@ This specialization offered by the University of Michigan provides a comprehensi
 
 This MicroMasters program is designed to provide learners with the skills and knowledge needed to pursue a career in data science. It consists of four courses that cover topics like probability and statistics, machine learning, data analysis, and visualization. Learners who complete this program can apply for a Master's program in Data Science at the University of San Diego.
 
-Here are good ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dreamstime.com%2Fphotos-images%2Fdata-science.html&psig=AOvVaw0QcLU6AxPm85w0FxSGcqFz&ust=1683460042299000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCJi55OD93_4CFQAAAAAdAAAAABAE) from Students
+Here are honest [dataisgood review](https://dataisgood.com/dataisgood-reviews/) from students.
 
 ## 5-Dataquest:
 
