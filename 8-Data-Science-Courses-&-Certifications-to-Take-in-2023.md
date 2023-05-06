@@ -35,8 +35,6 @@ This specialization offered by the University of Michigan provides a comprehensi
 
 This MicroMasters program is designed to provide learners with the skills and knowledge needed to pursue a career in data science. It consists of four courses that cover topics like probability and statistics, machine learning, data analysis, and visualization. Learners who complete this program can apply for a Master's program in Data Science at the University of San Diego.
 
-Here are honest [dataisgood review](https://dataisgood.com/dataisgood-reviews/) from students.
-
 ## 5-Dataquest:
 
 Dataquest is an online platform that offers interactive courses in data science. It provides courses in Python, R, SQL, and data visualization. The platform uses a project-based approach where learners can apply the concepts learned to real-world problems.
@@ -56,3 +54,5 @@ This course offered by Udemy is designed for individuals who are new to data sci
 ## Conclusion:
 
 These courses and certifications are some of the best options available for individuals who want to learn data science. Each of them has its own unique approach to teaching data science concepts and tools, and learners can choose the one that suits their learning style and goals. Obtaining a certification in data science can increase your employability and credibility in the field and help you pursue a career as a data scientist.
+
+Here are honest [dataisgood review](https://dataisgood.com/dataisgood-reviews/) from students.
