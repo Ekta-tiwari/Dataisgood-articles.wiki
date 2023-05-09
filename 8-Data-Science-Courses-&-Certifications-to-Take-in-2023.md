@@ -17,7 +17,7 @@ To get started with data science, it's essential to choose the right course. To 
 
 8-The course has excellent ratings – generally, greater than or equal to 4.5/5.
 
-Based on the criteria mentioned above, here are the top eight [data science](https://dataisgood.com/data-science/)courses and certifications for 2023:
+Based on the criteria mentioned above, here are the top eight data science courses and certifications for 2023:
 
 ## 1-Data Science Specialization - JHU @ Coursera:
 
@@ -26,6 +26,8 @@ This is a series of nine courses offered by Johns Hopkins University that covers
 ## 2-Introduction to Data Science - Metis:
 
 This course is designed for individuals who are new to data science and are interested in learning the basics. It covers topics like data acquisition, data cleaning, exploratory data analysis, data visualization, and communicating data insights. The course emphasizes the practical applications of data science through hands-on projects.
+
+Here is full details for Data Science courses in [dataisgood](https://dataisgood.com/)
 
 ## 3-Applied Data Science with Python Specialization - UMich @ Coursera:
 
@@ -49,10 +51,9 @@ This course offered by Harvard covers various aspects of data science. It covers
 
 ## 8-Python for Data Science and Machine Learning Bootcamp - Udemy:
 
-This course offered by Udemy is designed for individuals who are new to data science and want to learn Python programming for data analysis. It covers topics like Python programming, NumPy, Pandas, data visualization, and machine learning. The course includes hands-on projects that allow learners to apply the concepts learned to real-world problems.
+This course offered by Udemy is designed for individuals who are new to [data science](https://dataisgood.com/data-science/) and want to learn Python programming for data analysis. It covers topics like Python programming, NumPy, Pandas, data visualization, and machine learning. The course includes hands-on projects that allow learners to apply the concepts learned to real-world problems.
 
 ## Conclusion:
 
 These courses and certifications are some of the best options available for individuals who want to learn data science. Each of them has its own unique approach to teaching data science concepts and tools, and learners can choose the one that suits their learning style and goals. Obtaining a certification in data science can increase your employability and credibility in the field and help you pursue a career as a data scientist.
 
-Here are honest [dataisgood review](https://dataisgood.com/dataisgood-reviews/) from students.
